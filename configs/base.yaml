@@ -1,0 +1,20 @@
+stage: base
+datasets: [Cora, PubMed]
+seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+data_dir: data
+output_dir: runs
+device: auto
+threads: 4
+models: [linear_raw, linear_spectral, mlp_spectral, mlp_raw]
+spectral_dimensions: 128
+learning_rate: 0.01
+hidden_channels: 64
+dropout: 0.5
+mlp_epochs: 300
+linear_epochs: 1000
+weight_decay: 0.0
+propagation_steps: 50
+alphas: [0.1, 0.5, 0.8, 0.9, 0.95, 0.99]
+scales: [0.1, 1, 5, 10, 20, 50]
+include_validation_smoothing: true
+

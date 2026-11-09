@@ -1,0 +1,4 @@
+inherits: degree.yaml
+label_fraction_existing: 0.1
+output_dir: runs/budget_10
+
