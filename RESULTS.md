@@ -38,14 +38,6 @@ Mean node-homophily/C&S-error Spearman correlation for arriving nodes under the 
 
 These are descriptive associations. Per-degree-group correlations, before/after graph homophily, edge-type homophily, isolated cases, and labeled-neighbor coverage are saved separately. Arrivals are simulated, not chronological; conclusions apply to these graphs and protocols.
 
-## Detailed artifacts
+## Follow-up study in-progress
 
-- [Base reproduction](base/REPORT.md), [comparison plot](base/reproduction.png).
-- [Arrival results](arrival/REPORT.md), [connectivity comparison](arrival/subgroups.png).
-- [Degree-selection results](degree/REPORT.md), [degree-group comparison](degree/subgroups.png).
-- Each stage's summary.csv contains accuracy, macro-F1, paired gains and confidence intervals; per-seed directories contain masks, parameters, predictions, and diagnostics.
-- [Setup and execution instructions](../README.md).
-
-## Follow-up study
-
-[Lower label budgets (30% and 10%), correction versus smoothing, and measured CPU/GPU runtimes](label_budget_study/REPORT.md).
+[Lower label budgets, correction versus smoothing, calibration study, other datasets and measured CPU/GPU runtimes]
