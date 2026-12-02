@@ -1,9 +1,34 @@
 .venv/
+/.venv/
+venv/
 __pycache__/
+*.py[cod]
 .pytest_cache/
 .cache/
 *.egg-info/
-data/
-runs/
+.DS_Store
+Thumbs.db
+.env
+.idea/
+.vscode/
 *.pyc
 
+# Temporary input processing.
+/.g-*/
+
+# Generated PyG caches. Original graph inputs and the two spectral arrays are tracked.
+/data/**/processed/
+/data/*/provenance.json
+
+# New experiments and transient files. Published result databases are tracked.
+/work/
+/runs/
+/exports/
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite-journal
+*.log
+*.err
+/results/tests.xml
+
+~$*.docx
