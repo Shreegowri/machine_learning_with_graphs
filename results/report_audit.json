@@ -1,0 +1,22 @@
+{
+  "checks": {
+    "report_seeds": 648,
+    "report_primary_mean": 648,
+    "report_primary_sd": 648,
+    "report_mean_ci": 1296,
+    "report_complete_primary": 1,
+    "report_placement": 216,
+    "report_placement_count": 1,
+    "report_holm_family": 72,
+    "report_budget_count": 1,
+    "report_budget_mean": 90,
+    "report_bonferroni_bound": 90,
+    "report_noninferiority_decision": 90,
+    "report_one_sd_grid": 1,
+    "report_one_sd_statistics": 900,
+    "report_one_sd_mean_rule": 90,
+    "report_one_sd_supported": 90,
+    "report_one_sd_fixed": 90
+  },
+  "checks_total": 4972
+}

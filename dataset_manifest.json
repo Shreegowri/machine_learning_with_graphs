@@ -1,0 +1,286 @@
+{
+  "Cora": {
+    "classes": 7,
+    "copied_from_read_only_legacy": [],
+    "directed_storage_entries": 10556,
+    "documentation_url": "https://pytorch-geometric.readthedocs.io/en/2.7.0/generated/torch_geometric.datasets.Planetoid.html",
+    "family": "citation",
+    "features": 1433,
+    "graph_sha256": "353feff0e46b93f2a3bcaa0b800a0af0aef59f497c161c77984ca193d46c5a7b",
+    "input_edge_entries": 10556,
+    "license_status": "Dataset-specific redistribution terms not independently established; retain upstream attribution.",
+    "loader": "torch_geometric.datasets.Planetoid",
+    "loader_source_sha256": "05dac99ac24d7219ffd0208ea8732eaaa6b6548f9ff53b6a09639780d9e39397",
+    "masks": "Provided masks archived only. Study partitions are saved separately; do not compare custom-split scores directly with official leaderboards.",
+    "metadata_keys": [
+      "test_mask",
+      "train_mask",
+      "val_mask"
+    ],
+    "name": "Cora",
+    "nodes": 2708,
+    "preprocessing": "Binary undirected union; deduplicate; remove self loops. Raw features unchanged; no fitted normalization or graph embedding.",
+    "raw_files": {
+      "Cora/raw/ind.cora.allx": {
+        "bytes": 257305,
+        "sha256": "9419ba2f26f5c35243db64aba110e0f35a04851609e0dc5433450676ca6b8543"
+      },
+      "Cora/raw/ind.cora.ally": {
+        "bytes": 47959,
+        "sha256": "2b998f5cc7fedc86e7f97ca2498f47a1ffc1462c29e2d578b23bf3f62b6e7d71"
+      },
+      "Cora/raw/ind.cora.graph": {
+        "bytes": 59847,
+        "sha256": "58f13302f39dde8852dad6fe6d15b89b077b6d7f837626bce671ef80344b383d"
+      },
+      "Cora/raw/ind.cora.test.index": {
+        "bytes": 5000,
+        "sha256": "297ce89af2b51a6a194181c7dbe1796c6a1cf9cd9349a88383b1b1e227867875"
+      },
+      "Cora/raw/ind.cora.tx": {
+        "bytes": 148025,
+        "sha256": "b9afbaa4a400df991f6f02ef677e1e44da55ffc04801fd02f9e673987829226a"
+      },
+      "Cora/raw/ind.cora.ty": {
+        "bytes": 28135,
+        "sha256": "41f5ac76596a1699cc33f53084a2419e92961c42bb75f36fc38e616d348532ad"
+      },
+      "Cora/raw/ind.cora.x": {
+        "bytes": 22119,
+        "sha256": "23cfa55d91c6f624233f5eb7b6e3f141f1bd2b2ae39608a63cf5d084bb27baab"
+      },
+      "Cora/raw/ind.cora.y": {
+        "bytes": 4054,
+        "sha256": "94465c14eb53e04ca262198dcbb2521ee8af60fb3f3d546cd6ca24a511b0e7d1"
+      }
+    },
+    "source_url": "https://github.com/kimiyoung/planetoid/tree/master/data",
+    "torch_geometric_version": "2.7.0",
+    "unique_undirected_edges": 5278,
+    "cached_source": "data/Cora",
+    "class_counts": [
+      351,
+      217,
+      418,
+      818,
+      426,
+      298,
+      180
+    ]
+  },
+  "PubMed": {
+    "classes": 3,
+    "copied_from_read_only_legacy": [],
+    "directed_storage_entries": 88648,
+    "documentation_url": "https://pytorch-geometric.readthedocs.io/en/2.7.0/generated/torch_geometric.datasets.Planetoid.html",
+    "family": "citation",
+    "features": 500,
+    "graph_sha256": "511f1c4b7716775bacb27d97c89dee6f3a3698373d27c4fce6ed31d61bb47083",
+    "input_edge_entries": 88648,
+    "license_status": "Dataset-specific redistribution terms not independently established; retain upstream attribution.",
+    "loader": "torch_geometric.datasets.Planetoid",
+    "loader_source_sha256": "05dac99ac24d7219ffd0208ea8732eaaa6b6548f9ff53b6a09639780d9e39397",
+    "masks": "Provided masks archived only. Study partitions are saved separately; do not compare custom-split scores directly with official leaderboards.",
+    "metadata_keys": [
+      "test_mask",
+      "train_mask",
+      "val_mask"
+    ],
+    "name": "PubMed",
+    "nodes": 19717,
+    "preprocessing": "Binary undirected union; deduplicate; remove self loops. Raw features unchanged; no fitted normalization or graph embedding.",
+    "raw_files": {
+      "PubMed/raw/ind.pubmed.allx": {
+        "bytes": 7578385,
+        "sha256": "508e538e2abdccdd54c4d3e9f49d638b4af7107d85845f66ddea5a5152658b7e"
+      },
+      "PubMed/raw/ind.pubmed.ally": {
+        "bytes": 224739,
+        "sha256": "0c37bbe3b5014ec365e9d393cf4791925e5ed94fb194305d74f064a8d7b50f0e"
+      },
+      "PubMed/raw/ind.pubmed.graph": {
+        "bytes": 471808,
+        "sha256": "5b89f0036ca22909471f1e6558eb42fa06e0c730a577bde5b058b40638f81dc9"
+      },
+      "PubMed/raw/ind.pubmed.test.index": {
+        "bytes": 6000,
+        "sha256": "b101d421688bbaecbd82e8a18f1e282378d6830f3a37666f28ebc47f844341b5"
+      },
+      "PubMed/raw/ind.pubmed.tx": {
+        "bytes": 405505,
+        "sha256": "4eb5f5d0f30f26497eb0ac6ac9719d09c67e284f1ed0385c93f3ef27a671da3d"
+      },
+      "PubMed/raw/ind.pubmed.ty": {
+        "bytes": 12135,
+        "sha256": "ee2e0d4819d9fbcc403689c3bf2e49face401b605932f093bc58ab6461130fdd"
+      },
+      "PubMed/raw/ind.pubmed.x": {
+        "bytes": 23172,
+        "sha256": "fbe9cb5c47200d1b7769a26e579be3b7130b556831f9d850e77c4c74f2599b33"
+      },
+      "PubMed/raw/ind.pubmed.y": {
+        "bytes": 854,
+        "sha256": "e6c807633307a07ed659249006536a147c7999c797f11a2560752990181b41b3"
+      }
+    },
+    "source_url": "https://github.com/kimiyoung/planetoid/tree/master/data",
+    "torch_geometric_version": "2.7.0",
+    "unique_undirected_edges": 44324,
+    "cached_source": "data/PubMed",
+    "class_counts": [
+      4103,
+      7739,
+      7875
+    ]
+  },
+  "AmazonPhoto": {
+    "classes": 8,
+    "copied_from_read_only_legacy": [],
+    "directed_storage_entries": 238162,
+    "documentation_url": "https://pytorch-geometric.readthedocs.io/en/2.7.0/generated/torch_geometric.datasets.Amazon.html",
+    "family": "product co-purchase",
+    "features": 745,
+    "graph_sha256": "ba9c5ff6848d2b3a2db5d25406518c56623eb58132483333fc347be8a786fe27",
+    "input_edge_entries": 238162,
+    "license_status": "Upstream code is MIT; this is not treated as proof of a separate license for underlying Amazon data.",
+    "loader": "torch_geometric.datasets.Amazon",
+    "loader_source_sha256": "29abfebacd6cecd2e3f7c5fe47c4fb3391d59065747b0dc1ffc7af4e22f3e731",
+    "masks": "Provided masks archived only. Study partitions are saved separately; do not compare custom-split scores directly with official leaderboards.",
+    "metadata_keys": [],
+    "name": "AmazonPhoto",
+    "nodes": 7650,
+    "paper_url": "https://arxiv.org/abs/1811.05868",
+    "preprocessing": "Binary undirected union; deduplicate; remove self loops. Raw features unchanged; no fitted normalization or graph embedding.",
+    "raw_files": {
+      "Photo/raw/amazon_electronics_photo.npz": {
+        "bytes": 17113960,
+        "sha256": "bdb1feb8e6ff42ee44024b04479145029c563fd42fc31bff80af20887ba0439a"
+      }
+    },
+    "source_url": "https://github.com/shchur/gnn-benchmark/tree/master/data/npz",
+    "torch_geometric_version": "2.7.0",
+    "unique_undirected_edges": 119081,
+    "cached_source": "data/AmazonPhoto",
+    "class_counts": [
+      369,
+      1686,
+      703,
+      915,
+      882,
+      823,
+      1941,
+      331
+    ]
+  },
+  "RomanEmpire": {
+    "classes": 18,
+    "copied_from_read_only_legacy": [],
+    "directed_storage_entries": 65854,
+    "documentation_url": "https://pytorch-geometric.readthedocs.io/en/2.7.0/generated/torch_geometric.datasets.HeterophilousGraphDataset.html",
+    "family": "word dependency",
+    "features": 300,
+    "graph_sha256": "f1c0bf279725b203e7709778c41aaa03a36ddc5a3935e67e5369d2c4166c721e",
+    "input_edge_entries": 65854,
+    "license_status": "Dataset-specific license not established from the inspected upstream pages; Wikipedia-derived content requires attribution review before redistribution.",
+    "loader": "torch_geometric.datasets.HeterophilousGraphDataset",
+    "loader_source_sha256": "f6b4f8164b6b70d613abfd549c11693777990b9604757586d458d11f0df9d02f",
+    "masks": "Provided masks archived only. Study partitions are saved separately; do not compare custom-split scores directly with official leaderboards.",
+    "metadata_keys": [
+      "test_mask",
+      "train_mask",
+      "val_mask"
+    ],
+    "name": "RomanEmpire",
+    "nodes": 22662,
+    "paper_url": "https://arxiv.org/abs/2302.11640",
+    "preprocessing": "Binary undirected union; deduplicate; remove self loops. Raw features unchanged; no fitted normalization or graph embedding.",
+    "raw_files": {
+      "roman_empire/raw/roman_empire.npz": {
+        "bytes": 20401489,
+        "sha256": "a58ba741d123bf892fe5c872138d07463d75a2e9012360b8dd78ac2d4766d428"
+      }
+    },
+    "source_url": "https://github.com/yandex-research/heterophilous-graphs/blob/main/data/roman_empire.npz",
+    "torch_geometric_version": "2.7.0",
+    "unique_undirected_edges": 32927,
+    "cached_source": "data/RomanEmpire",
+    "class_counts": [
+      944,
+      3163,
+      3133,
+      2502,
+      2487,
+      1359,
+      1244,
+      1080,
+      852,
+      789,
+      717,
+      445,
+      428,
+      365,
+      329,
+      319,
+      312,
+      2194
+    ]
+  },
+  "AmazonRatings": {
+    "classes": 5,
+    "copied_from_read_only_legacy": [],
+    "directed_storage_entries": 186100,
+    "documentation_url": "https://pytorch-geometric.readthedocs.io/en/2.7.0/generated/torch_geometric.datasets.HeterophilousGraphDataset.html",
+    "family": "product co-purchase and rating",
+    "features": 300,
+    "graph_sha256": "9219610aedbf30f5ab4d833af920daba0bd6ddf88a555fd5cc24039cae97f6da",
+    "input_edge_entries": 186100,
+    "license_status": "Dataset-specific redistribution terms not independently established; retain upstream attribution.",
+    "loader": "torch_geometric.datasets.HeterophilousGraphDataset",
+    "loader_source_sha256": "f6b4f8164b6b70d613abfd549c11693777990b9604757586d458d11f0df9d02f",
+    "masks": "Provided masks archived only. Study partitions are saved separately; do not compare custom-split scores directly with official leaderboards.",
+    "metadata_keys": [
+      "test_mask",
+      "train_mask",
+      "val_mask"
+    ],
+    "name": "AmazonRatings",
+    "nodes": 24492,
+    "paper_url": "https://arxiv.org/abs/2302.11640",
+    "preprocessing": "Binary undirected union; deduplicate; remove self loops. Raw features unchanged; no fitted normalization or graph embedding.",
+    "raw_files": {
+      "amazon_ratings/raw/amazon_ratings.npz": {
+        "bytes": 27744018,
+        "sha256": "4c3a3e3b9d9f6cba0fede4625a00aad8c5721c1a36ed771367f446763241c7dd"
+      }
+    },
+    "source_url": "https://github.com/yandex-research/heterophilous-graphs/blob/main/data/amazon_ratings.npz",
+    "torch_geometric_version": "2.7.0",
+    "unique_undirected_edges": 93050,
+    "cached_source": "data/AmazonRatings",
+    "class_counts": [
+      6560,
+      9010,
+      5678,
+      2183,
+      1061
+    ]
+  },
+  "Rice31": {
+    "task": "graduation year 2006-2009",
+    "groups": "residence codes, evaluation only",
+    "cached_source": "data/Rice31/Rice31.mat",
+    "sha256": "ec7e4b35c6db6a23ca55e5a30bfe1b899c0b5c97e1b5a9abf16f3b8aa08c2537",
+    "source_url": "https://raw.githubusercontent.com/Pchambet/facebook100-social-structure/a30d7f4601d50f835b8d0c672efc5b6c4bf0d6bc/data/facebook100/Rice31.mat",
+    "paper": "https://arxiv.org/abs/1102.2166",
+    "graph_sha256": "50a5e81681b6e491f3a0ce2af2ac6531246c3e992c3295b9d095c4ac5d05040d",
+    "nodes": 2586,
+    "unique_undirected_edges": 106606,
+    "class_counts": [
+      601,
+      665,
+      710,
+      610
+    ],
+    "features": 512
+  }
+}

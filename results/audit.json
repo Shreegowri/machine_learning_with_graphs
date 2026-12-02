@@ -1,0 +1,171 @@
+{
+  "status": "complete",
+  "datasets": {
+    "Cora": {
+      "fits": 1800,
+      "seeds": 100,
+      "checkpoint_validation_max_difference_nodes": 0,
+      "crossed_seeds": 100,
+      "crossed_metric_rows": 97200,
+      "rows_matched_to_core": 21000,
+      "data_sha256": "353feff0e46b93f2a3bcaa0b800a0af0aef59f497c161c77984ca193d46c5a7b",
+      "source_sha256": {
+        "fit_signature": "121671c11c9512d3f7d301a91c7bcb4ec79d4161954d8b0b3f2a80df1828c6b3",
+        "evaluation_signature": "91827762bc75528c7120a8a96d98600b4aa47d4256b81e932867b3e836bc20f7",
+        "crossed_signature": "23c247db93c8a5d5659de6796dddb28269596a5b9b1c28459873b582e4546ff2"
+      },
+      "numeric_recomputation_differences": []
+    },
+    "PubMed": {
+      "fits": 1800,
+      "seeds": 100,
+      "checkpoint_validation_max_difference_nodes": 0,
+      "crossed_seeds": 100,
+      "crossed_metric_rows": 97200,
+      "rows_matched_to_core": 21000,
+      "data_sha256": "511f1c4b7716775bacb27d97c89dee6f3a3698373d27c4fce6ed31d61bb47083",
+      "source_sha256": {
+        "fit_signature": "121671c11c9512d3f7d301a91c7bcb4ec79d4161954d8b0b3f2a80df1828c6b3",
+        "evaluation_signature": "91827762bc75528c7120a8a96d98600b4aa47d4256b81e932867b3e836bc20f7",
+        "crossed_signature": "23c247db93c8a5d5659de6796dddb28269596a5b9b1c28459873b582e4546ff2"
+      },
+      "numeric_recomputation_differences": []
+    },
+    "AmazonPhoto": {
+      "fits": 1800,
+      "seeds": 100,
+      "checkpoint_validation_max_difference_nodes": 0,
+      "crossed_seeds": 100,
+      "crossed_metric_rows": 97200,
+      "rows_matched_to_core": 21000,
+      "data_sha256": "ba9c5ff6848d2b3a2db5d25406518c56623eb58132483333fc347be8a786fe27",
+      "source_sha256": {
+        "fit_signature": "121671c11c9512d3f7d301a91c7bcb4ec79d4161954d8b0b3f2a80df1828c6b3",
+        "evaluation_signature": "91827762bc75528c7120a8a96d98600b4aa47d4256b81e932867b3e836bc20f7",
+        "crossed_signature": "23c247db93c8a5d5659de6796dddb28269596a5b9b1c28459873b582e4546ff2"
+      },
+      "numeric_recomputation_differences": []
+    },
+    "RomanEmpire": {
+      "fits": 1800,
+      "seeds": 100,
+      "checkpoint_validation_max_difference_nodes": 0,
+      "crossed_seeds": 100,
+      "crossed_metric_rows": 97200,
+      "rows_matched_to_core": 21000,
+      "data_sha256": "f1c0bf279725b203e7709778c41aaa03a36ddc5a3935e67e5369d2c4166c721e",
+      "source_sha256": {
+        "fit_signature": "121671c11c9512d3f7d301a91c7bcb4ec79d4161954d8b0b3f2a80df1828c6b3",
+        "evaluation_signature": "91827762bc75528c7120a8a96d98600b4aa47d4256b81e932867b3e836bc20f7",
+        "crossed_signature": "23c247db93c8a5d5659de6796dddb28269596a5b9b1c28459873b582e4546ff2"
+      },
+      "numeric_recomputation_differences": []
+    },
+    "AmazonRatings": {
+      "fits": 1800,
+      "seeds": 100,
+      "checkpoint_validation_max_difference_nodes": 0,
+      "crossed_seeds": 100,
+      "crossed_metric_rows": 97200,
+      "rows_matched_to_core": 21000,
+      "data_sha256": "9219610aedbf30f5ab4d833af920daba0bd6ddf88a555fd5cc24039cae97f6da",
+      "source_sha256": {
+        "fit_signature": "121671c11c9512d3f7d301a91c7bcb4ec79d4161954d8b0b3f2a80df1828c6b3",
+        "evaluation_signature": "91827762bc75528c7120a8a96d98600b4aa47d4256b81e932867b3e836bc20f7",
+        "crossed_signature": "23c247db93c8a5d5659de6796dddb28269596a5b9b1c28459873b582e4546ff2"
+      },
+      "numeric_recomputation_differences": []
+    },
+    "Rice31": {
+      "fits": 1800,
+      "seeds": 100,
+      "checkpoint_validation_max_difference_nodes": 0,
+      "crossed_seeds": 100,
+      "crossed_metric_rows": 97200,
+      "rows_matched_to_core": 21000,
+      "data_sha256": "50a5e81681b6e491f3a0ce2af2ac6531246c3e992c3295b9d095c4ac5d05040d",
+      "source_sha256": {
+        "fit_signature": "121671c11c9512d3f7d301a91c7bcb4ec79d4161954d8b0b3f2a80df1828c6b3",
+        "evaluation_signature": "91827762bc75528c7120a8a96d98600b4aa47d4256b81e932867b3e836bc20f7",
+        "crossed_signature": "23c247db93c8a5d5659de6796dddb28269596a5b9b1c28459873b582e4546ff2"
+      },
+      "numeric_recomputation_differences": []
+    }
+  },
+  "scope": {
+    "first": 4000,
+    "count": 100,
+    "float64_reference": "Record every representative metric discrepancy, including singleton label changes near ties.",
+    "representative_epoch": "First frozen seed, all budgets and placements; one spectral checkpoint per citation graph."
+  },
+  "base": {
+    "Cora": {
+      "seeds": 100,
+      "numeric_recomputation_differences": []
+    },
+    "PubMed": {
+      "seeds": 100,
+      "numeric_recomputation_differences": []
+    }
+  },
+  "checks": {
+    "reference_diffusion": 27,
+    "isolated_top_class": 27,
+    "zero_residual": 1,
+    "omitted_edges_masks": 19,
+    "mlp_information": 38,
+    "dataset_identity": 6,
+    "source_signature": 18,
+    "fit_grid": 600,
+    "recorded_mask_fingerprint": 43200,
+    "equal_class_quota": 10800,
+    "fit_metadata": 10800,
+    "learned_parameter_count": 10800,
+    "checkpoint_policy": 10800,
+    "seed_complete": 600,
+    "panel_fingerprint": 600,
+    "tuning_grid": 600,
+    "unique_scores": 126000,
+    "complete_core_protocols": 600,
+    "pairs": 63000,
+    "n_accuracy_macro_f1": 126000,
+    "mlp_protocol_invariance": 63000,
+    "subgroup_counts": 945000,
+    "subgroup_partitions": 315000,
+    "rho_support": 63000,
+    "rho_range": 945000,
+    "isolated_mlp_cs_same": 12600,
+    "community_counts": 332870,
+    "community_cohort_partition": 8400,
+    "cross_unique": 583200,
+    "cross_metrics": 583200,
+    "cross_fixed_predictor": 291600,
+    "cross_isolated": 43200,
+    "cross_complete": 600,
+    "cross_recomputed_overlap": 126000,
+    "cross_overlap_counter": 600,
+    "unique_episodes": 9000,
+    "edge_block_counts": 9000,
+    "isolates_count": 9000,
+    "edge_homophily": 27000,
+    "graph_homophily": 9000,
+    "structure_grid": 600,
+    "representative_checkpoint": 108,
+    "restored_output": 108,
+    "saved_validation_checkpoints": 6,
+    "replicated_full_scores": 432,
+    "recomputed_degree_h_groups": 3240,
+    "recomputed_node_h_correlation": 3240,
+    "validation_refit": 36,
+    "database_rows": 6,
+    "database_integrity": 6,
+    "observed_community_reconstruction": 162,
+    "base_seed_complete": 200,
+    "base_masks": 200,
+    "base_embedding": 200,
+    "base_class_coverage": 600,
+    "base_example_replicated": 8,
+    "base_example_f1": 4
+  },
+  "checks_total": 4789962
+}

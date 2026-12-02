@@ -1,0 +1,44 @@
+[
+  {
+    "dataset": "Cora",
+    "fits": 1800,
+    "retained_checkpoints": 18,
+    "bytes": 13004800,
+    "bytes_before_compaction": 151400448
+  },
+  {
+    "dataset": "PubMed",
+    "fits": 1800,
+    "retained_checkpoints": 18,
+    "bytes": 9265152,
+    "bytes_before_compaction": 433602560
+  },
+  {
+    "dataset": "AmazonPhoto",
+    "fits": 1800,
+    "retained_checkpoints": 18,
+    "bytes": 9924608,
+    "bytes_before_compaction": 449703936
+  },
+  {
+    "dataset": "RomanEmpire",
+    "fits": 1800,
+    "retained_checkpoints": 18,
+    "bytes": 9019392,
+    "bytes_before_compaction": 2950717440
+  },
+  {
+    "dataset": "AmazonRatings",
+    "fits": 1800,
+    "retained_checkpoints": 18,
+    "bytes": 13279232,
+    "bytes_before_compaction": 894533632
+  },
+  {
+    "dataset": "Rice31",
+    "fits": 1800,
+    "retained_checkpoints": 18,
+    "bytes": 9256960,
+    "bytes_before_compaction": 83173376
+  }
+]

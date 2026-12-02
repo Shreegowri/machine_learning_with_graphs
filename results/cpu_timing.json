@@ -1,0 +1,56 @@
+[
+  {
+    "dataset": "Cora",
+    "seed": 4000,
+    "training_budget": 30,
+    "models": 3,
+    "threads": 2,
+    "epochs": 300,
+    "elapsed_seconds": 7.237216899986379
+  },
+  {
+    "dataset": "PubMed",
+    "seed": 4000,
+    "training_budget": 30,
+    "models": 3,
+    "threads": 2,
+    "epochs": 300,
+    "elapsed_seconds": 25.688499800045975
+  },
+  {
+    "dataset": "AmazonPhoto",
+    "seed": 4000,
+    "training_budget": 30,
+    "models": 3,
+    "threads": 2,
+    "epochs": 300,
+    "elapsed_seconds": 12.155690900050104
+  },
+  {
+    "dataset": "RomanEmpire",
+    "seed": 4000,
+    "training_budget": 30,
+    "models": 3,
+    "threads": 2,
+    "epochs": 300,
+    "elapsed_seconds": 25.62026589992456
+  },
+  {
+    "dataset": "AmazonRatings",
+    "seed": 4000,
+    "training_budget": 30,
+    "models": 3,
+    "threads": 2,
+    "epochs": 300,
+    "elapsed_seconds": 26.90821689995937
+  },
+  {
+    "dataset": "Rice31",
+    "seed": 4000,
+    "training_budget": 30,
+    "models": 3,
+    "threads": 2,
+    "epochs": 300,
+    "elapsed_seconds": 4.1278274999931455
+  }
+]

@@ -1,0 +1,453 @@
+{
+  "seed": 4000,
+  "device": "cuda:0",
+  "observations": 64052,
+  "disagreements": 0,
+  "reference": "float64 full episode graph; no truncation of existing components",
+  "by_dataset": {
+    "Cora": [
+      {
+        "batch": 1,
+        "retention": 0.25,
+        "peers": false,
+        "setting": "selected",
+        "n": 1,
+        "disagreements": 0,
+        "disagreements_margin_gt_1e5th": 0
+      },
+      {
+        "batch": 1,
+        "retention": 0.25,
+        "peers": false,
+        "setting": "fixed_nonzero",
+        "n": 1,
+        "disagreements": 0,
+        "disagreements_margin_gt_1e5th": 0
+      },
+      {
+        "batch": 16,
+        "retention": 1.0,
+        "peers": true,
+        "setting": "selected",
+        "n": 16,
+        "disagreements": 0,
+        "disagreements_margin_gt_1e5th": 0
+      },
+      {
+        "batch": 16,
+        "retention": 1.0,
+        "peers": true,
+        "setting": "fixed_nonzero",
+        "n": 16,
+        "disagreements": 0,
+        "disagreements_margin_gt_1e5th": 0
+      },
+      {
+        "batch": 0,
+        "retention": 0.25,
+        "peers": true,
+        "setting": "selected",
+        "n": 542,
+        "disagreements": 0,
+        "disagreements_margin_gt_1e5th": 0
+      },
+      {
+        "batch": 0,
+        "retention": 0.25,
+        "peers": true,
+        "setting": "fixed_nonzero",
+        "n": 542,
+        "disagreements": 0,
+        "disagreements_margin_gt_1e5th": 0
+      },
+      {
+        "batch": 0,
+        "retention": 0.0,
+        "peers": true,
+        "setting": "selected",
+        "n": 542,
+        "disagreements": 0,
+        "disagreements_margin_gt_1e5th": 0
+      },
+      {
+        "batch": 0,
+        "retention": 0.0,
+        "peers": true,
+        "setting": "fixed_nonzero",
+        "n": 542,
+        "disagreements": 0,
+        "disagreements_margin_gt_1e5th": 0
+      }
+    ],
+    "PubMed": [
+      {
+        "batch": 1,
+        "retention": 0.25,
+        "peers": false,
+        "setting": "selected",
+        "n": 1,
+        "disagreements": 0,
+        "disagreements_margin_gt_1e5th": 0
+      },
+      {
+        "batch": 1,
+        "retention": 0.25,
+        "peers": false,
+        "setting": "fixed_nonzero",
+        "n": 1,
+        "disagreements": 0,
+        "disagreements_margin_gt_1e5th": 0
+      },
+      {
+        "batch": 16,
+        "retention": 1.0,
+        "peers": true,
+        "setting": "selected",
+        "n": 16,
+        "disagreements": 0,
+        "disagreements_margin_gt_1e5th": 0
+      },
+      {
+        "batch": 16,
+        "retention": 1.0,
+        "peers": true,
+        "setting": "fixed_nonzero",
+        "n": 16,
+        "disagreements": 0,
+        "disagreements_margin_gt_1e5th": 0
+      },
+      {
+        "batch": 0,
+        "retention": 0.25,
+        "peers": true,
+        "setting": "selected",
+        "n": 3943,
+        "disagreements": 0,
+        "disagreements_margin_gt_1e5th": 0
+      },
+      {
+        "batch": 0,
+        "retention": 0.25,
+        "peers": true,
+        "setting": "fixed_nonzero",
+        "n": 3943,
+        "disagreements": 0,
+        "disagreements_margin_gt_1e5th": 0
+      },
+      {
+        "batch": 0,
+        "retention": 0.0,
+        "peers": true,
+        "setting": "selected",
+        "n": 3943,
+        "disagreements": 0,
+        "disagreements_margin_gt_1e5th": 0
+      },
+      {
+        "batch": 0,
+        "retention": 0.0,
+        "peers": true,
+        "setting": "fixed_nonzero",
+        "n": 3943,
+        "disagreements": 0,
+        "disagreements_margin_gt_1e5th": 0
+      }
+    ],
+    "AmazonPhoto": [
+      {
+        "batch": 1,
+        "retention": 0.25,
+        "peers": false,
+        "setting": "selected",
+        "n": 1,
+        "disagreements": 0,
+        "disagreements_margin_gt_1e5th": 0
+      },
+      {
+        "batch": 1,
+        "retention": 0.25,
+        "peers": false,
+        "setting": "fixed_nonzero",
+        "n": 1,
+        "disagreements": 0,
+        "disagreements_margin_gt_1e5th": 0
+      },
+      {
+        "batch": 16,
+        "retention": 1.0,
+        "peers": true,
+        "setting": "selected",
+        "n": 16,
+        "disagreements": 0,
+        "disagreements_margin_gt_1e5th": 0
+      },
+      {
+        "batch": 16,
+        "retention": 1.0,
+        "peers": true,
+        "setting": "fixed_nonzero",
+        "n": 16,
+        "disagreements": 0,
+        "disagreements_margin_gt_1e5th": 0
+      },
+      {
+        "batch": 0,
+        "retention": 0.25,
+        "peers": true,
+        "setting": "selected",
+        "n": 1530,
+        "disagreements": 0,
+        "disagreements_margin_gt_1e5th": 0
+      },
+      {
+        "batch": 0,
+        "retention": 0.25,
+        "peers": true,
+        "setting": "fixed_nonzero",
+        "n": 1530,
+        "disagreements": 0,
+        "disagreements_margin_gt_1e5th": 0
+      },
+      {
+        "batch": 0,
+        "retention": 0.0,
+        "peers": true,
+        "setting": "selected",
+        "n": 1530,
+        "disagreements": 0,
+        "disagreements_margin_gt_1e5th": 0
+      },
+      {
+        "batch": 0,
+        "retention": 0.0,
+        "peers": true,
+        "setting": "fixed_nonzero",
+        "n": 1530,
+        "disagreements": 0,
+        "disagreements_margin_gt_1e5th": 0
+      }
+    ],
+    "RomanEmpire": [
+      {
+        "batch": 1,
+        "retention": 0.25,
+        "peers": false,
+        "setting": "selected",
+        "n": 1,
+        "disagreements": 0,
+        "disagreements_margin_gt_1e5th": 0
+      },
+      {
+        "batch": 1,
+        "retention": 0.25,
+        "peers": false,
+        "setting": "fixed_nonzero",
+        "n": 1,
+        "disagreements": 0,
+        "disagreements_margin_gt_1e5th": 0
+      },
+      {
+        "batch": 16,
+        "retention": 1.0,
+        "peers": true,
+        "setting": "selected",
+        "n": 16,
+        "disagreements": 0,
+        "disagreements_margin_gt_1e5th": 0
+      },
+      {
+        "batch": 16,
+        "retention": 1.0,
+        "peers": true,
+        "setting": "fixed_nonzero",
+        "n": 16,
+        "disagreements": 0,
+        "disagreements_margin_gt_1e5th": 0
+      },
+      {
+        "batch": 0,
+        "retention": 0.25,
+        "peers": true,
+        "setting": "selected",
+        "n": 4532,
+        "disagreements": 0,
+        "disagreements_margin_gt_1e5th": 0
+      },
+      {
+        "batch": 0,
+        "retention": 0.25,
+        "peers": true,
+        "setting": "fixed_nonzero",
+        "n": 4532,
+        "disagreements": 0,
+        "disagreements_margin_gt_1e5th": 0
+      },
+      {
+        "batch": 0,
+        "retention": 0.0,
+        "peers": true,
+        "setting": "selected",
+        "n": 4532,
+        "disagreements": 0,
+        "disagreements_margin_gt_1e5th": 0
+      },
+      {
+        "batch": 0,
+        "retention": 0.0,
+        "peers": true,
+        "setting": "fixed_nonzero",
+        "n": 4532,
+        "disagreements": 0,
+        "disagreements_margin_gt_1e5th": 0
+      }
+    ],
+    "AmazonRatings": [
+      {
+        "batch": 1,
+        "retention": 0.25,
+        "peers": false,
+        "setting": "selected",
+        "n": 1,
+        "disagreements": 0,
+        "disagreements_margin_gt_1e5th": 0
+      },
+      {
+        "batch": 1,
+        "retention": 0.25,
+        "peers": false,
+        "setting": "fixed_nonzero",
+        "n": 1,
+        "disagreements": 0,
+        "disagreements_margin_gt_1e5th": 0
+      },
+      {
+        "batch": 16,
+        "retention": 1.0,
+        "peers": true,
+        "setting": "selected",
+        "n": 16,
+        "disagreements": 0,
+        "disagreements_margin_gt_1e5th": 0
+      },
+      {
+        "batch": 16,
+        "retention": 1.0,
+        "peers": true,
+        "setting": "fixed_nonzero",
+        "n": 16,
+        "disagreements": 0,
+        "disagreements_margin_gt_1e5th": 0
+      },
+      {
+        "batch": 0,
+        "retention": 0.25,
+        "peers": true,
+        "setting": "selected",
+        "n": 4898,
+        "disagreements": 0,
+        "disagreements_margin_gt_1e5th": 0
+      },
+      {
+        "batch": 0,
+        "retention": 0.25,
+        "peers": true,
+        "setting": "fixed_nonzero",
+        "n": 4898,
+        "disagreements": 0,
+        "disagreements_margin_gt_1e5th": 0
+      },
+      {
+        "batch": 0,
+        "retention": 0.0,
+        "peers": true,
+        "setting": "selected",
+        "n": 4898,
+        "disagreements": 0,
+        "disagreements_margin_gt_1e5th": 0
+      },
+      {
+        "batch": 0,
+        "retention": 0.0,
+        "peers": true,
+        "setting": "fixed_nonzero",
+        "n": 4898,
+        "disagreements": 0,
+        "disagreements_margin_gt_1e5th": 0
+      }
+    ],
+    "Rice31": [
+      {
+        "batch": 1,
+        "retention": 0.25,
+        "peers": false,
+        "setting": "selected",
+        "n": 1,
+        "disagreements": 0,
+        "disagreements_margin_gt_1e5th": 0
+      },
+      {
+        "batch": 1,
+        "retention": 0.25,
+        "peers": false,
+        "setting": "fixed_nonzero",
+        "n": 1,
+        "disagreements": 0,
+        "disagreements_margin_gt_1e5th": 0
+      },
+      {
+        "batch": 16,
+        "retention": 1.0,
+        "peers": true,
+        "setting": "selected",
+        "n": 16,
+        "disagreements": 0,
+        "disagreements_margin_gt_1e5th": 0
+      },
+      {
+        "batch": 16,
+        "retention": 1.0,
+        "peers": true,
+        "setting": "fixed_nonzero",
+        "n": 16,
+        "disagreements": 0,
+        "disagreements_margin_gt_1e5th": 0
+      },
+      {
+        "batch": 0,
+        "retention": 0.25,
+        "peers": true,
+        "setting": "selected",
+        "n": 517,
+        "disagreements": 0,
+        "disagreements_margin_gt_1e5th": 0
+      },
+      {
+        "batch": 0,
+        "retention": 0.25,
+        "peers": true,
+        "setting": "fixed_nonzero",
+        "n": 517,
+        "disagreements": 0,
+        "disagreements_margin_gt_1e5th": 0
+      },
+      {
+        "batch": 0,
+        "retention": 0.0,
+        "peers": true,
+        "setting": "selected",
+        "n": 517,
+        "disagreements": 0,
+        "disagreements_margin_gt_1e5th": 0
+      },
+      {
+        "batch": 0,
+        "retention": 0.0,
+        "peers": true,
+        "setting": "fixed_nonzero",
+        "n": 517,
+        "disagreements": 0,
+        "disagreements_margin_gt_1e5th": 0
+      }
+    ]
+  }
+}

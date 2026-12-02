@@ -1,0 +1,11 @@
+dataset,experiment,model,seed_labels,runs,paper_accuracy_pct,accuracy_pct,accuracy_sd_pp,macro_f1
+Cora,"original 10, unstratified",base,train,10,,76.58671586715867,2.152433665400722,0.7413468969090561
+Cora,"original 10, unstratified",cs_autoscale,train,10,87.39,88.21033210332104,1.0809072079003843,0.8697011369029468
+Cora,"original 10, unstratified",cs_autoscale,train_plus_validation_smoothing,10,88.55,88.70848708487085,1.0320382269816981,0.8759383096194554
+Cora,"final 100, stratified",base,train,100,,76.34317343173433,1.6882562939024566,0.7428529909297107
+Cora,"final 100, stratified",cs_autoscale,train,100,87.39,88.02029520295201,1.367235139664508,0.8695891090638003
+PubMed,"original 10, unstratified",base,train,10,,89.00862068965519,0.5736240834277654,0.8871402510768396
+PubMed,"original 10, unstratified",cs_autoscale,train,10,89.33,89.69827586206897,0.5601159614890059,0.8930885463078596
+PubMed,"original 10, unstratified",cs_autoscale,train_plus_validation_smoothing,10,89.5,89.80476673427992,0.5337875171982407,0.8941586497578312
+PubMed,"final 100, stratified",base,train,100,,88.5125538929749,0.47182332778929714,0.8823678131105281
+PubMed,"final 100, stratified",cs_autoscale,train,100,89.33,89.27872178544257,0.43537435521451784,0.8890889491038096

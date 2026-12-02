@@ -1,0 +1,11 @@
+# Install the CPU or CUDA build of torch for your platform first.
+torch==2.7.1
+torch-geometric==2.7.0
+numpy==2.5.4
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+networkx==3.7
+PyYAML==6.0.3
+pandas==3.0.1
+pytest==9.2.0

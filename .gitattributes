@@ -1,0 +1,11 @@
+# Scientific fingerprints include file bytes. Keep checkouts identical on Windows and Unix.
+* -text whitespace=trailing-space,space-before-tab,cr-at-eol
+data/** binary
+*.sqlite binary
+*.npy binary
+*.npz binary
+*.pt binary
+*.png binary
+*.pdf binary
+*.zip binary
+*.docx binary

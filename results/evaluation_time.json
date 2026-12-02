@@ -1,0 +1,44 @@
+[
+  {
+    "dataset": "Cora",
+    "detail_splits": 100,
+    "crossed_splits": 100,
+    "detailed_eval_median_seconds": 2.132999999972526,
+    "crossed_eval_median_seconds": 3.3445000000065193
+  },
+  {
+    "dataset": "PubMed",
+    "detail_splits": 100,
+    "crossed_splits": 100,
+    "detailed_eval_median_seconds": 8.577999999979511,
+    "crossed_eval_median_seconds": 5.320500000030734
+  },
+  {
+    "dataset": "AmazonPhoto",
+    "detail_splits": 100,
+    "crossed_splits": 100,
+    "detailed_eval_median_seconds": 14.875,
+    "crossed_eval_median_seconds": 5.367499999993015
+  },
+  {
+    "dataset": "RomanEmpire",
+    "detail_splits": 100,
+    "crossed_splits": 100,
+    "detailed_eval_median_seconds": 11.257999999972526,
+    "crossed_eval_median_seconds": 0.8285000000032596
+  },
+  {
+    "dataset": "AmazonRatings",
+    "detail_splits": 100,
+    "crossed_splits": 100,
+    "detailed_eval_median_seconds": 18.523499999952037,
+    "crossed_eval_median_seconds": 6.570499999972526
+  },
+  {
+    "dataset": "Rice31",
+    "detail_splits": 100,
+    "crossed_splits": 100,
+    "detailed_eval_median_seconds": 12.742000000027474,
+    "crossed_eval_median_seconds": 5.7894999999552965
+  }
+]

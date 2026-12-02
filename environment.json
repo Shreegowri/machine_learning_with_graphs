@@ -1,0 +1,48 @@
+{
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "system": "Windows",
+  "release": "11",
+  "os_build": "10.0.26200",
+  "architecture": "AMD64",
+  "cpu": "AMD64 Family 23 Model 1 Stepping 1, AuthenticAMD",
+  "sqlite": "3.53.1",
+  "torch_cuda_build": "12.8",
+  "torch_cudnn": 90701,
+  "gpu": [
+    {
+      "index": 0,
+      "model": "NVIDIA GeForce RTX 2080 Ti",
+      "capability": [
+        7,
+        5
+      ],
+      "memory_bytes": 11810832384
+    },
+    {
+      "index": 1,
+      "model": "NVIDIA GeForce RTX 2080 Ti",
+      "capability": [
+        7,
+        5
+      ],
+      "memory_bytes": 11810701312
+    }
+  ],
+  "driver_version": "617.42",
+  "libraries": {
+    "torch": "2.7.1+cu128",
+    "torch-geometric": "2.7.0",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "pandas": "3.0.1",
+    "matplotlib": "3.11.2",
+    "networkx": "3.7",
+    "pytest": "9.2.0"
+  },
+  "root_lock_sha256": "5bb59f1bf920132d2aff0e4508ea12be42729cd844c5073f6aceccacf2ed85f7",
+  "additional_requirements": {
+    "pandas": "3.0.1"
+  },
+  "checkpoint_precision": "FP32 master weights/Adam/loss/BatchNorm statistics; CUDA FP16 matrix multiplication; CPU FP32"
+}

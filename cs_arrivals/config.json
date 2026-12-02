@@ -1,0 +1,11 @@
+{
+  "datasets": ["Cora", "PubMed", "AmazonPhoto", "RomanEmpire", "AmazonRatings", "Rice31"],
+  "first_seed": 4000, "splits": 100,
+  "budgets": [10, 20, 30, 40, 50, 60],
+  "policies": ["random", "degree_weighted", "degree_coverage"],
+  "arrival_fraction": 0.20, "old_validation_fraction": 0.10, "old_test_fraction": 0.10,
+  "epochs": 300, "hidden": 64, "dropout": 0.5, "learning_rate": 0.01,
+  "steps": 50, "correction_grid": [0.0, 0.5, 0.9], "smoothing_grid": [0.0, 0.5, 0.9],
+  "protocol_budget": 30, "protocol_policy": "random", "panel_size": 32,
+  "budget_margin_percentage_points": 1.0
+}
