@@ -1,6 +1,0 @@
-inherits: arrival.yaml
-stage: degree
-policies: [random, degree_weighted, degree_coverage]
-cross_edge_retentions: [1.0]
-arrival_edge_options: [true]
-
