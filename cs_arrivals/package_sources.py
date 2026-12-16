@@ -18,6 +18,7 @@ def inventory():
     sources = [PROJECT/name for name in (".gitattributes", ".gitignore", "pytest.ini", "requirements.txt",
                "requirements-lock.txt", "dataset_manifest.json", "environment.json", "cs_arrivals/config.json")]
     sources.extend(PROJECT.glob("*.md"))
+    sources.append(PROJECT/"availability_extra/README.md")
     for folder in ("cs_arrivals", "correct_smooth", "tests"):
         sources.extend((PROJECT/folder).rglob("*.py"))
     sources.extend((PROJECT/"configs").glob("*.yaml"))
@@ -35,6 +36,8 @@ def inventory():
 
     results = [p for p in (PROJECT/"results").iterdir() if p.is_file() and
                p.suffix in {".sqlite", ".json", ".csv", ".png"}]
+    results.extend(p for p in (PROJECT/"availability_extra").iterdir()
+                   if p.is_file() and p.suffix in {".csv", ".gz", ".json"})
     results.extend(p for p in (PROJECT/"results/figures").iterdir() if p.suffix in {".pdf", ".png"})
     return {group: {p.relative_to(PROJECT).as_posix(): record(p) for p in sorted(paths)}
             for group, paths in [("sources", sources), ("inputs", inputs), ("results", results)]}

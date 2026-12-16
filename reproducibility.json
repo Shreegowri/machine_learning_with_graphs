@@ -8,6 +8,10 @@
       "bytes": 526,
       "sha256": "001958ceff93291e3710abcc0c1bf925e49834b0bc0cfada6ea64e539707cb34"
     },
+    "availability_extra/README.md": {
+      "bytes": 5456,
+      "sha256": "e3609684dd27ea817577ad26506c1abfa77d162a442a67336b9089237fd54867"
+    },
     "BASE_REFERENCE.md": {
       "bytes": 2035,
       "sha256": "74029090d8361eeb90efd84559c2f5b59fffa29c3e2807b46b12a559d69897bb"
@@ -71,6 +75,22 @@
     "cs_arrivals/audit.py": {
       "bytes": 42704,
       "sha256": "65bc4da5a4a65588db7da0e11012c8a95a080018b8b345fa7d6535d1fe9b51b6"
+    },
+    "cs_arrivals/availability.py": {
+      "bytes": 11333,
+      "sha256": "b4ba14b0ca7b05ad5d7e35513685f76b232382e17c20925766b4a8b092db8cec"
+    },
+    "cs_arrivals/availability_analysis.py": {
+      "bytes": 6242,
+      "sha256": "14c231f1f29b0ea3741e6a3c81d264762698a1537bc989f0761c29d4bbfa6ef7"
+    },
+    "cs_arrivals/availability_export.py": {
+      "bytes": 8262,
+      "sha256": "0746d6635ec8f32510ecc0f1f66b1d6f47c4b5ba4875a13fc07ed359797f11dc"
+    },
+    "cs_arrivals/availability_rebuild.py": {
+      "bytes": 8478,
+      "sha256": "b578a057a765d0b16fff16b480afb9f41e4be5ae9a4818c9a2508ae16f876111"
     },
     "cs_arrivals/base_reference.py": {
       "bytes": 6022,
@@ -149,8 +169,8 @@
       "sha256": "cdbc257dd85a87e8727ceb920ab01a8082d4c0b56e2c859daf5f6a7a61f814ae"
     },
     "cs_arrivals/package_sources.py": {
-      "bytes": 2816,
-      "sha256": "b8b0c6c03f6f0b0476170c286674f40abe1b8774263180c11a0b3eadfc624be4"
+      "bytes": 3025,
+      "sha256": "4b0905c3e46e15739194ca7bc7695ffdc5146a224c5460d896e8cea6defb1024"
     },
     "cs_arrivals/plots.py": {
       "bytes": 9785,
@@ -233,8 +253,8 @@
       "sha256": "c809c969ec7e11b9ff37784e9c6fcc0b7c5148d168e18b05aed797e03fbd6ead"
     },
     "README.md": {
-      "bytes": 4559,
-      "sha256": "e6ccd3815310129be881003d5d67534ff07a5c5d65c4b6c19c68d5ef7989bfd0"
+      "bytes": 5008,
+      "sha256": "b78a55849ce082d42f0deca513d04dc7285de7dd717bcec3825bdfa622e89e5c"
     },
     "references/base/REPORT.md": {
       "bytes": 4325,
@@ -251,6 +271,10 @@
     "requirements.txt": {
       "bytes": 224,
       "sha256": "bf7b9bc72be9d82512a806de72a214c6c30b7daaf7837d7f874804387da3d675"
+    },
+    "tests/test_availability.py": {
+      "bytes": 4156,
+      "sha256": "7249d6bf6436a6c3299aa9daeb9ef2641e2b7505b4e884c9a562bfb00a9e8338"
     },
     "tests/test_data.py": {
       "bytes": 1754,
@@ -368,6 +392,34 @@
     }
   },
   "results": {
+    "availability_extra/availability_audit.json": {
+      "bytes": 4137,
+      "sha256": "b23d1b5a5f412f6f2f7d2c77e84c5347510fef57fed3ab16e42d95011422da20"
+    },
+    "availability_extra/availability_purchases.csv": {
+      "bytes": 10661,
+      "sha256": "5cf0570481d77eb93b82ad94bae4536e3788957c2fd499384ea55bdf0b854e2f"
+    },
+    "availability_extra/availability_repair.csv": {
+      "bytes": 7110,
+      "sha256": "680ec5abad569ca5413bdc9e5503b95f4edcdf8199b3cf03857e390a3f717bd8"
+    },
+    "availability_extra/availability_splits.csv.gz": {
+      "bytes": 2060950,
+      "sha256": "a4a33995dbaa91bafef37d0a6b83791a362631f3446ba23ea0d29f23475d99d7"
+    },
+    "availability_extra/availability_summary.csv": {
+      "bytes": 13493,
+      "sha256": "79f2512149aed74275dc7f5373bacc636eb818672925fa102c002a1b72cea4b2"
+    },
+    "availability_extra/availability_table_17.csv": {
+      "bytes": 465,
+      "sha256": "ee36e2e66fee186b3f9cb2000ef8d03e6523a6e42c7eba05c5687fa9ffbcf6d0"
+    },
+    "availability_extra/findings.json": {
+      "bytes": 633,
+      "sha256": "4af5270e5af4bed03bad187c993fc87e535e7e746b1758c5f07a0db761657c7d"
+    },
     "results/AmazonPhoto.sqlite": {
       "bytes": 9924608,
       "sha256": "e8a9a2f03aab2c89f5ac4aaddc07d3ef3bb809fa790ed75b3c73f7a520087744"
@@ -467,6 +519,10 @@
     "results/figures/community_homophily.png": {
       "bytes": 134325,
       "sha256": "6be887e3c2adc037b597e4ecd955cfe65a24c82d163d7d574bcad01ac7937f9b"
+    },
+    "results/figures/label_availability.png": {
+      "bytes": 102475,
+      "sha256": "d583a5f5c41988476cd9499a82c565ea29d49ebff9b3e3ddee57b1703a587ae1"
     },
     "results/figures/local_homophily.pdf": {
       "bytes": 35316,

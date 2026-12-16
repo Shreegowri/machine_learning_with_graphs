@@ -1,0 +1,24 @@
+{
+  "fits": 10800,
+  "fits_missing_classes": 0,
+  "joint_repair": {
+    "tested": 24,
+    "supported": 0
+  },
+  "purchases": {
+    "tested": 72,
+    "uniform_favored": 16,
+    "degree_rule_favored": 0,
+    "inconclusive": 56
+  },
+  "roman_empire_10_high_contact": {
+    "cost_pp": 0.5743601059135037,
+    "coverage_minus_uniform_pp": -1.4541041482789052,
+    "mlp_change_pp": -1.4541041482789052,
+    "propagation_increment_change_pp": 0.0,
+    "uniform_tv_pct": 6.42519305019305,
+    "coverage_tv_pct": 13.484762824048538,
+    "uniform_and_coverage_fits": 200,
+    "fits_with_both_strengths_zero": 200
+  }
+}

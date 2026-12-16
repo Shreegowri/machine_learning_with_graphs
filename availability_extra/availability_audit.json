@@ -1,0 +1,196 @@
+{
+  "verified_fits": 10800,
+  "datasets": {
+    "Cora": {
+      "splits": 100,
+      "fits": 1800,
+      "verified_output_width": 7,
+      "fits_missing_any_class": 0,
+      "minimum_training_counts_by_class": [
+        13,
+        8,
+        19,
+        41,
+        22,
+        13,
+        5
+      ],
+      "distinct_numbers_of_occupied_contact_bands": [
+        4
+      ],
+      "range_of_contact_rank_changes": {
+        "low_minus_neutral": [
+          -0.10979927842402692,
+          -0.03914940486764967
+        ],
+        "high_minus_neutral": [
+          0.03606448747557289,
+          0.11726727046327734
+        ]
+      }
+    },
+    "PubMed": {
+      "splits": 100,
+      "fits": 1800,
+      "verified_output_width": 3,
+      "fits_missing_any_class": 0,
+      "minimum_training_counts_by_class": [
+        278,
+        564,
+        582
+      ],
+      "distinct_numbers_of_occupied_contact_bands": [
+        3
+      ],
+      "range_of_contact_rank_changes": {
+        "low_minus_neutral": [
+          -0.09525054272487754,
+          -0.04339930554792615
+        ],
+        "high_minus_neutral": [
+          0.04242715115695472,
+          0.09861384092262365
+        ]
+      }
+    },
+    "AmazonPhoto": {
+      "splits": 100,
+      "fits": 1800,
+      "verified_output_width": 8,
+      "fits_missing_any_class": 0,
+      "minimum_training_counts_by_class": [
+        15,
+        70,
+        34,
+        48,
+        47,
+        30,
+        118,
+        12
+      ],
+      "distinct_numbers_of_occupied_contact_bands": [
+        4
+      ],
+      "range_of_contact_rank_changes": {
+        "low_minus_neutral": [
+          -0.10982847543331764,
+          -0.045241129899690924
+        ],
+        "high_minus_neutral": [
+          0.045588030567313975,
+          0.11240068969789807
+        ]
+      }
+    },
+    "RomanEmpire": {
+      "splits": 100,
+      "fits": 1800,
+      "verified_output_width": 18,
+      "fits_missing_any_class": 0,
+      "minimum_training_counts_by_class": [
+        38,
+        204,
+        215,
+        114,
+        101,
+        72,
+        68,
+        39,
+        43,
+        27,
+        18,
+        11,
+        20,
+        8,
+        11,
+        10,
+        9,
+        131
+      ],
+      "distinct_numbers_of_occupied_contact_bands": [
+        3
+      ],
+      "range_of_contact_rank_changes": {
+        "low_minus_neutral": [
+          -0.09178992607280351,
+          -0.042509253538543734
+        ],
+        "high_minus_neutral": [
+          0.04178528425591144,
+          0.09773806656268064
+        ]
+      }
+    },
+    "AmazonRatings": {
+      "splits": 100,
+      "fits": 1800,
+      "verified_output_width": 5,
+      "fits_missing_any_class": 0,
+      "minimum_training_counts_by_class": [
+        470,
+        666,
+        397,
+        137,
+        50
+      ],
+      "distinct_numbers_of_occupied_contact_bands": [
+        4
+      ],
+      "range_of_contact_rank_changes": {
+        "low_minus_neutral": [
+          -0.09957749961590756,
+          -0.04497422079987834
+        ],
+        "high_minus_neutral": [
+          0.04490368233080444,
+          0.10236677150820633
+        ]
+      }
+    },
+    "Rice31": {
+      "splits": 100,
+      "fits": 1800,
+      "verified_output_width": 4,
+      "fits_missing_any_class": 0,
+      "minimum_training_counts_by_class": [
+        30,
+        30,
+        36,
+        16
+      ],
+      "distinct_numbers_of_occupied_contact_bands": [
+        4
+      ],
+      "range_of_contact_rank_changes": {
+        "low_minus_neutral": [
+          -0.120764186733197,
+          -0.042326401542405245
+        ],
+        "high_minus_neutral": [
+          0.040595011166241424,
+          0.11735182537680222
+        ]
+      }
+    }
+  },
+  "exact_repeat_checks_except_runtime": {
+    "Cora": [
+      [
+        4000,
+        10
+      ],
+      [
+        4000,
+        30
+      ],
+      [
+        4001,
+        10
+      ],
+      [
+        4001,
+        30
+      ]
+    ]
+  }
+}

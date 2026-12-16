@@ -6,6 +6,10 @@ With random placement, 30% training labels and all edges visible, C&S gained 15.
 
 ![Arrival accuracy by dataset, training budget and label placement](results/figures/budget.png)
 
+## Appendix G. Can degree coverage repair biased access to labels?
+
+The [Appendix G experiment](availability_extra/) separates which nodes are available for labeling from which labels we buy. It reuses the six graphs and 100 matched splits. Run `python -m cs_arrivals.availability_rebuild` after setup to reproduce Figure 8, Table 17 and the paired tests from all 10,800 additional fits. The appendix includes separate instructions for retraining.
+
 ## Reproduce a result
 
 Run these commands from the repository root with Python 3.12. The Windows and Linux CPU setup uses the PyTorch CPU wheel. Python package installation requires internet access or a local wheel cache. All six graph inputs and both reference spectral embeddings are included.
